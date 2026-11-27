@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400">
+  <rect width="1280" height="400" fill="#0f110e"/>
+  <g fill="#7ae01e" opacity="0.08" transform="skewX(-14)">
+    <rect x="900" y="0" width="60" height="400"/><rect x="1000" y="0" width="24" height="400"/><rect x="1060" y="0" width="10" height="400"/>
+  </g>
+  <g transform="translate(110 72) scale(0.5)"><g transform="translate(256 256) skewX(-14) translate(-256 -256)"><g fill="#7ae01e"><rect x="40" y="228" width="72" height="18" opacity="0.55"/><rect x="70" y="266" width="42" height="18" opacity="0.3"/></g><path fill="#7ae01e" d="M184 130 H384 V186 H200 V228 H344 L384 268 V338 L328 382 H136 V326 H320 V284 H176 L136 244 V178 Z"/></g></g>
+  <text x="400" y="212" font-family="JetBrainsMono Nerd Font" font-weight="800" font-style="italic" font-size="120" fill="#f2f5ee" letter-spacing="-2">sugomi</text>
+  <text x="404" y="266" font-family="JetBrainsMono Nerd Font" font-size="30" fill="#9aa394">fast, sharp developer tools</text>
+  <g transform="translate(404 292) skewX(-14)"><rect width="120" height="6" fill="#7ae01e"/></g>
+</svg>

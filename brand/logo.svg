@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Sugomi</title>
+  <rect width="512" height="512" fill="#0f110e"/>
+  <g transform="translate(28 0)"><g transform="translate(256 256) skewX(-14) translate(-256 -256)"><g fill="#7ae01e"><rect x="40" y="228" width="72" height="18" opacity="0.55"/><rect x="70" y="266" width="42" height="18" opacity="0.3"/></g><path fill="#7ae01e" d="M184 130 H384 V186 H200 V228 H344 L384 268 V338 L328 382 H136 V326 H320 V284 H176 L136 244 V178 Z"/></g></g>
+</svg>

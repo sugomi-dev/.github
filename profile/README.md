@@ -14,6 +14,7 @@ and clear about what it found.
 | Project | What it does | Built with |
 |---|---|---|
 | [**prunr**](https://github.com/sugomi-dev/prunr) | Finds dead code in Node.js projects (unused files, exports and dependencies), with CommonJS as a first-class citizen. | Rust |
+| [**erdraw**](https://github.com/sugomi-dev/erdraw) | Draws the Mermaid ER diagram of a PostgreSQL or MySQL database into your docs, as a GitHub Action, and keeps it current. | TypeScript |
 | [**Rustpaper**](https://github.com/sugomi-dev/Rustpaper) | Wallpaper Engine wallpapers on Linux and Wayland, on any layer-shell compositor. | Rust |
 
 ## How we build
